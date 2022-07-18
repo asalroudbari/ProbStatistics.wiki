@@ -1,1 +1,7 @@
-sth must be written here
+>** Cross-validation**
+
+
+
+
+>**Leave-one-out cross-validation**
+
