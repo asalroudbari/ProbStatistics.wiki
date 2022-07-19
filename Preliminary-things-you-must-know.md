@@ -21,4 +21,5 @@ The Law of Large Numbers describes what happens when performing the same experim
 
 We are not able to calculate the expectations all the tome and sometimes we have to approximate them. Monte Carlo methods are a form of stochastic integration used to approximate expectations by invoking the law of large numbers.
 
-
+ 
+>**Hamiltonian Monte Carlo**
