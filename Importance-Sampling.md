@@ -1,7 +1,6 @@
 > **Importance Sampling**
 
-Importance sampling is a simple procedure for computing expectations that is used when we can more easily obtain samples from some approximating distribution g(θ) than directly from the target distribution p(θ).
-
+For the monte carlo method we have to sample from the target distribution, but if we can't do this, so we should use Importance Sampling. For this method we should have a proposal distribution and sample from that. 
 
 >**Pareto smoothed importance sampling (PSIS)**
 
