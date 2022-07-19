@@ -1,6 +1,6 @@
 > **Importance Sampling**
 
-
+Importance sampling is a simple procedure for computing expectations that is used when we can more easily obtain samples from some approximating distribution g(θ) than directly from the target distribution p(θ).
 
 
 >**Pareto smoothed importance sampling (PSIS)**
