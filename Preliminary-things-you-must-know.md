@@ -5,6 +5,12 @@
 >**Likelihood**
 
 
+>**PDF**
+
+
+>**CDF**
+
+>**Inverse CDF method**
 
 >**The Law Of Large Numbers**
 
