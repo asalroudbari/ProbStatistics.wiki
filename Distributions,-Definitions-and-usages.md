@@ -62,3 +62,13 @@ On the other hand, while we have a fixed rate or scale, as alpha or K increases 
 The Pareto distribution is a skewed distribution with heavy, or “slowly decaying” tails (i.e. much of the data is in the tails) and is defined by a shape parameter, k (also called a slope parameter or Pareto Index and it should be positive) and a scale parameter. It has a bulk in the beginning and a long tail. The shape parameter k is telling how many finite moments the distribution has. 
 ![image](https://user-images.githubusercontent.com/73219545/179948081-8046bef5-1d88-48b3-a866-c77310932e45.png)
 
+
+
+>** Horse shoe prior**
+
+It aims to make the idea is that the irrelevant would get also in posterior shrunk towards near zero and relevant variables because the prior has thick tails and also has large values. 
+
+
+
+>**Spike and Slab prior**
+
