@@ -35,6 +35,20 @@ This distribution has 2 parameters while defining:
 
 
 ![image](https://user-images.githubusercontent.com/73219545/179937708-83204aaf-0a05-4c6f-8eb4-a7fccf3e6c3e.png)
+![image](https://user-images.githubusercontent.com/73219545/179940398-ab2c0bb4-d633-4def-8566-8d99d20a2987.png)
+
+
+
+In the pic below, With the same shape, when the rate lambda gets higher, the tail gets shorter(so the time will dicrease)
+
+
+![image](https://user-images.githubusercontent.com/73219545/179942129-c9947432-afe3-4760-8dbb-ddc007d1024b.png)
+
+
+On the other hand, while we have a fixed rate or scale, as alpha or K increases the tail gets longer so the time that we're waiting increases. 
+
+![image](https://user-images.githubusercontent.com/73219545/179943765-68eeef04-a6b2-4b7d-b882-e291e8efbb9e.png)
+
 
 
 > **Student t-distribution**
