@@ -59,5 +59,5 @@ On the other hand, while we have a fixed rate or scale, as alpha or K increases 
 
 >** Pareto Distribution**
 
-The Pareto distribution is a skewed distribution with heavy, or “slowly decaying” tails (i.e. much of the data is in the tails) and is defined by a shape parameter, α (also called a slope parameter or Pareto Index) and a location parameter, X.
+The Pareto distribution is a skewed distribution with heavy, or “slowly decaying” tails (i.e. much of the data is in the tails) and is defined by a shape parameter, α (also called a slope parameter or Pareto Index) and a location parameter, X and k which is Lower bound on data.
 
