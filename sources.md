@@ -1,3 +1,5 @@
+[Gamma Shapes](https://towardsdatascience.com/gamma-distribution-intuition-derivation-and-examples-55f407423840)
+
 [Gamma Distribution](https://en.wikipedia.org/wiki/Gamma_distribution)
 
 
